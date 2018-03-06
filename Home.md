@@ -9,7 +9,7 @@ The objective of this analysis is to identify, for a range of origin points, wha
 ‘Market potential’ can be assessed by weighting all potential destinations by a factor designed to represent their attractiveness to the origin point. In the context of performing commercial site selection, such factors might include GDP per capita or population (positively related), or the number of other firms (negatively related). 
 We refer to each origin – destination pair as an ‘O-D’ pair, and the matrix of travel times from all origin points to all destination points as an ‘O-D matrix’. An example of such a matrix is given below for five origin and destination points, A to E: 
 
-![](https://ira.mit.edu/blog/agent-based-visualization)
+![](https://static1.squarespace.com/static/59e00d33197aea1a0ab61282/t/59e3c24bb07869a85b1cd9ee/1508098663663/odmatrix.png?format=1000w)
  
 Image credit: https://ira.mit.edu/blog/agent-based-visualization 
 Where in the Project Cycle does this fit?
