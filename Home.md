@@ -89,7 +89,7 @@ _If I want demand to halve every t minutes of travel time, I should set lambda t
 
 Selecting various values of ‘t’ sets various ‘interpretable’ values for lambda, which can then be used in the Market Potential code. 
 
-**Attractiveness** - Similar to lambda, setting the correct attractiveness parameter requires consideration of the question, and good, in mind. The characteristics that determine a place’s market attractiveness will vary relative to the good being sold. Taking the example above, if we are considering a low value product such as vegetables, population may be more relevant than income in determining a destination’s attractiveness; conversely, a measure of income such as GDP per capita may be more relevant to the experters of a high value product such as wine or jewelry. 
+**Attractiveness** – Similar to lambda, setting the correct attractiveness parameter requires consideration of the question, and good, in mind. The characteristics that determine a place’s market attractiveness will vary relative to the good being sold. Taking the example above, if we are considering a low value product such as vegetables, population may be more relevant than income in determining a destination’s attractiveness; conversely, a measure of income such as GDP per capita may be more relevant to the exporters of a high value product such as wine or jewelry. 
 
 ## Data Input Requirements
 The scripts expect a comma separated values (.csv) file, where each origin or destination is a row. The file should contain columns with, at a minimum, the following four pieces of information: 
