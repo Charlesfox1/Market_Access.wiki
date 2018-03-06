@@ -12,10 +12,13 @@ We refer to each origin – destination pair as an ‘O-D’ pair, and the matri
 ![](https://static1.squarespace.com/static/59e00d33197aea1a0ab61282/t/59e3c24bb07869a85b1cd9ee/1508098663663/odmatrix.png?format=1000w)
  
 Image credit: https://ira.mit.edu/blog/agent-based-visualization 
-Where in the Project Cycle does this fit?
+
+## Where in the Project Cycle does this fit?
 This type of analysis is well suited for the project design phase. In particular, it is excellent for comparing potential sites for an intervention. By quantifying the current state of accessibility from various origins with respect to a goal, it allows the user to directly appraise one site versus another, and even identify the optimal site from a large population of potential sites. 
+
 It is not so well suited to monitoring and evaluation because it uses the Open Street Map (OSM) network as the road network dataset. To see this, take the example of a road project. In order for a project to be represented on OSM, it must be manually added to the dataset by a user. The market accessibility would need to be calculated before and after the addition of the road to the dataset in order to detect a change (as represented, presumably, by shorter journeys for some O-D pairs). 
-Methodology: Market Access
+
+## Methodology: Market Access
 The code draws extensively on the APIs that are now freely and commercially available to calculate travel times against the Open Street Map road network. 
 It is pre-programmed to access three separate APIs, all of which return a travel time matrix, in seconds:
 -	Open Source Routing Machine (OSRM)
