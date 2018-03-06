@@ -47,3 +47,4 @@ Many of our use cases require more than 12 origins or destinations. As such, the
 3.	Move to the next batch of 12 destinations and repeat step 2 until the travel time to all destinations is calculated;
 4.	Move to the next batch of 12 origins and repeat steps 1 - 3 until the matrix is filled in for all origins. 
 
+This is easiest visualized as a chessboard – where the algorithm is moving horizontally _across_ all destinations, before moving _down_ to the next ‘row’ of origins
