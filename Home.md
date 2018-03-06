@@ -59,21 +59,21 @@ The output of this is an O-D matrix, completed with a travel time from every ori
 ## Methodology: Market Potential
 With the O-D matrix from the Market Access process calculated, it is possible to weight the destinations positively by their attractiveness, and negatively by their distance to ascertain a measure of market potential. For each origin, the sum of the distance-weighted attractiveness is calculated. This relationship is represented by the following expression:
 
-Market Potential for Om = ∑n (Attractiveness Dn X e ^ ((-λ X (ρOmDn))))
+   Market Potential for Om = ∑ (Attractiveness Dn X e ^ ((-λ X (ρOmDn))))
 
 Where:
 
-Om = An Origin, of which there are m 
+   Om = An Origin, of which there are m 
 
-Dn = a Destination, of which there are n
+   Dn = a Destination, of which there are n
 
-λ = Distance decay parameter 
+   λ = Distance decay parameter 
 
-ρOmDn = the distance between Om and Dn
+   ρOmDn = the distance between Om and Dn
 
 Where the origin is also a legitimate destination, it may also be relevant to add the attractiveness of the origin as well, unmodified by distance: 
 
-Market Potential for Om = ∑n (Attractiveness Dn X e ^ ((-λ X (ρOmDn)))) + Attractiveness Om
+   Market Potential for Om = ∑ (Attractiveness Dn X e ^ ((-λ X (ρOmDn)))) + Attractiveness Om
 
 The two measures which require careful selection here are:
 
