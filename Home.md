@@ -135,6 +135,6 @@ The following flags are optional, and do not need to be included for the script 
 
 -R – in the event of a process recovery, specify the last known save point number here
 
--T – counter for the number of times the process has been restarted. Start from 1 for the first restart (2 for the second, etc.) 
+-Z – counter for the number of times the process has been restarted. Start from 1 for the first restart (2 for the second, etc.) 
 
 -l – limit mode. This will restrain the origin and destination list length to the inputted integer value. This is very useful for ‘trial running’ the process to ensure that the outputs are the correct shape before downloading the data for the entire matrix. 
